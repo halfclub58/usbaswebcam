@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Include inside `impl/res/layout/preview_layout.xml` inside `texture_view_card`
+  (or above `ui_control_container`) to expose the 4 DeviceAsWebcam Plus controls.
+-->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/daw_plus_controls_bar"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_gravity="bottom|center_horizontal"
+    android:layout_marginBottom="12dp"
+    android:orientation="horizontal"
+    android:paddingStart="8dp"
+    android:paddingEnd="8dp"
+    android:paddingTop="4dp"
+    android:paddingBottom="4dp"
+    android:background="#AA000000">
+
+    <Button
+        android:id="@+id/btn_rotation_lock"
+        android:layout_width="wrap_content"
+        android:layout_height="36dp"
+        android:minWidth="48dp"
+        android:text="0°"
+        android:textSize="11sp"
+        android:textColor="#FFFFFF"
+        android:background="?android:attr/selectableItemBackground" />
+
+    <Button
+        android:id="@+id/btn_scale_mode"
+        android:layout_width="wrap_content"
+        android:layout_height="36dp"
+        android:minWidth="48dp"
+        android:text="FIT"
+        android:textSize="11sp"
+        android:textColor="#FFFFFF"
+        android:background="?android:attr/selectableItemBackground" />
+
+    <Button
+        android:id="@+id/btn_mirror_toggle"
+        android:layout_width="wrap_content"
+        android:layout_height="36dp"
+        android:minWidth="56dp"
+        android:text="MIR:ON"
+        android:textSize="11sp"
+        android:textColor="#FFFFFF"
+        android:background="?android:attr/selectableItemBackground" />
+
+    <Button
+        android:id="@+id/btn_torch_toggle"
+        android:layout_width="wrap_content"
+        android:layout_height="36dp"
+        android:minWidth="64dp"
+        android:text="TORCH:OFF"
+        android:textSize="11sp"
+        android:textColor="#FFFFFF"
+        android:background="?android:attr/selectableItemBackground" />
+
+    <Button
+        android:id="@+id/btn_camera_cycle"
+        android:layout_width="wrap_content"
+        android:layout_height="36dp"
+        android:minWidth="56dp"
+        android:text="CAM"
+        android:textSize="11sp"
+        android:textColor="#FFFFFF"
+        android:background="?android:attr/selectableItemBackground" />
+
+</LinearLayout>

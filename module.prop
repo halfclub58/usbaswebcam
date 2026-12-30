@@ -1,0 +1,6 @@
+id=deviceaswebcam_plus
+name=DeviceAsWebcam Plus
+version=v1.0
+versionCode=1
+author=halfclub58
+description=Enhanced DeviceAsWebcam module for Motorola Edge 30 Fusion (tundra) on LineageOS 24.0 (BakaSU/KernelSU) with rotation lock + fit/crop, front mirror toggle, torch toggle, multi-camera switcher, and NV12/NV21/YUYV chroma-order safeguards.

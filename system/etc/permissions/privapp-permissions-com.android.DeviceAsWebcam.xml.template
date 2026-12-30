@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  TEMPLATE ONLY — KEEP INACTIVE (.template) UNLESS DIFFING AGAINST STOCK SHOWS
+  MISSING PRIVILEGED PERMISSIONS.
+
+  To check stock permissions on-device:
+    adb shell dumpsys package com.android.DeviceAsWebcam | grep -A 30 "requested permissions"
+    adb shell find /system /system_ext /product -iname "*DeviceAsWebcam*.xml"
+
+  Only rename to privapp-permissions-com.android.DeviceAsWebcam.xml if a
+  required privileged permission is absent from the stock XML on your ROM.
+-->
+<permissions>
+    <privapp-permissions package="com.android.DeviceAsWebcam">
+        <permission name="android.permission.MANAGE_USB"/>
+        <permission name="android.permission.SYSTEM_CAMERA"/>
+    </privapp-permissions>
+</permissions>

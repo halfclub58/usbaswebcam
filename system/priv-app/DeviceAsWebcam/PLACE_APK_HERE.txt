@@ -1,0 +1,14 @@
+Place the compiled and platform-signed DeviceAsWebcam.apk in this directory:
+
+  system/priv-app/DeviceAsWebcam/DeviceAsWebcam.apk
+
+Notes:
+- Target package: com.android.DeviceAsWebcam
+- Verify the stock install path on your device before packaging:
+    adb shell pm path com.android.DeviceAsWebcam
+  If stock lives under /system_ext/priv-app/DeviceAsWebcam or
+  /product/priv-app/DeviceAsWebcam, mirror that path under system/.
+- Do NOT leave this text file inside a production flashable zip.
+  scripts/build_module.sh excludes PLACE_APK_HERE.txt automatically.
+- Ensure versionCode >= stock and the APK is signed with the matching
+  ROM platform certificate (never commit *.pk8, *.pem, *.keystore, or *.jks).
